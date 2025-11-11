@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boss Burger - Restaurant</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Optional: Google font -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --primary:#d35400;
+      --accent:#f7e7d6;
+      --dark:#111;
+    }
+    body{ font-family: 'Roboto', sans-serif; background:#fffdf9; color:#222; }
+    /* HERO */
+    .hero {
+      background-image: url(c6bb9592f49c25413846e5b4627f0787.jpg); /* Remplace par ta photo */
+      background-size: cover;
+      background-position: center;
+      min-height: 80vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color: white;
+      text-align:center;
+      position:relative;
+    }
+    .hero::after{
+      content:"";
+      position:absolute; inset:0;
+      background:linear-gradient(180deg, rgba(0,0,0,0.25), rgba(0,0,0,0.45));
+    }
+    .hero .inner { position:relative; z-index:1; }
+    .card-img-top { object-fit:cover; height:180px; }
+    footer { background:var(--dark); color:white; padding:24px 0; }
+    .badge-price { background:var(--primary); color:white; border-radius: .5rem; padding:.25rem .6rem; }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Boss Burger</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">À propos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="home" class="hero mb-5">
+    <div class="inner container">
+      <h1 class="display-5 fw-bold">Les meilleurs burgers de Tunis</h1>
+      <p class="lead">Ingrédients frais, recettes maison et ambiance chaleureuse.</p>
+      <a class="btn btn-lg btn-warning text-dark mt-3" href="#menu">Voir le menu</a>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- MENU GRID -->
+    <section id="menu" class="mb-5">
+      <h2 class="mb-4">Notre menu</h2>
+      <div class="row g-4">
+        <!-- Card 1 -->
+        <div class="col-sm-6 col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="Classic-homemade-hamburger.jpg" class="card-img-top" alt="Classic burger">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Classic Burger</h5>
+              <p class="card-text">Steak, fromage, salade, tomate, sauce maison.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <span class="badge-price">15.9 DT</span>
+                <a href="#" class="btn btn-sm btn-outline-primary">Commander</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-sm-6 col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="chicken burger2.webp" class="card-img-top" alt="Chicken burger">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Chicken Burger</h5>
+              <p class="card-text">Croustillant, salade croquante et sauce citronnée.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <span class="badge-price">17.9 DT</span>
+                <a href="#" class="btn btn-sm btn-outline-primary">Commander</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-sm-6 col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="Bacon burger.jpg" class="card-img-top" alt="Bacon burger" width="500px">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Bacon Burger</h5>
+              <p class="card-text">Bacon fumé, oignons caramélisés et cheddar.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <span class="badge-price">20 DT</span>
+                <a href="#" class="btn btn-sm btn-outline-primary">Commander</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ABOUT - 2 columns grid -->
+    <section id="about" class="mb-5">
+      <div class="row align-items-center g-4">
+        <div class="col-md-6">
+          <img src="restro.png" class="img-fluid rounded shadow-sm" alt="Interior">
+        </div>
+        <div class="col-md-6">
+          <h2>À propos de nous</h2>
+          <p>Boss Burger sert des recettes préparées chaque jour avec des produits locaux. Notre équipe est passionnée et notre priorité est la qualité. Venez goûter nos spécialités et profiter d'une ambiance conviviale.</p>
+          <p class="mb-0"><strong>Horaires :</strong> Lun–Dim 11:30–22:00</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact form -->
+    <section id="contact" class="mb-5">
+      <h2>Contact</h2>
+      <div class="row">
+        <div class="col-md-6">
+          <form>
+            <div class="mb-3">
+              <label class="form-label">Nom</label>
+              <input type="text" class="form-control" placeholder="Votre nom">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" placeholder="email@exemple.com">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Message</label>
+              <textarea class="form-control" rows="4"></textarea>
+            </div>
+            <button class="btn btn-primary">Envoyer</button>
+          </form>
+        </div>
+
+        <div class="col-md-6">
+          <h5>Informations</h5>
+          <p>Téléphone: 20 07 14 17</p>
+          <p>Adresse: Menzah 5, en face du lycée pilote. </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center mt-5">
+    <div class="container">
+      <p class="mb-2">&copy; <strong>Boss Burger</strong> — Tous droits réservés</p>
+      <div>
+        <a class="text-decoration-none me-3" href="#"><img src="fb.png" alt="fb" width="20"></a>
+        <a class="text-decoration-none me-3" href="#"><img src="insta.avif" alt="ig" width="20"></a>
+        <a class="text-decoration-none" href="#"><img src="twitter-vecteur-logo-logo-vecteur-medias-sociaux_901408-401.avif" alt="tw" width="20"></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

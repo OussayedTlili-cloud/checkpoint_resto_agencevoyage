@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voyages Horizon - Landing</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <style>
+    body { font-family:'Roboto', sans-serif; background:#f7fbff; color:#123; }
+    .hero-travel {
+      background-image: url(hero1.avif); /* remplace */
+      background-size: cover;
+      background-position:center;
+      min-height:65vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:white;
+      position:relative;
+    }
+    .hero-travel::after{ content:""; position:absolute; inset:0; background:rgba(0,0,0,0.35);}
+    .hero-content{ position:relative; z-index:1; text-align:center; }
+    .destination-card img{ height:180px; object-fit:cover; }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Voyages Horizon</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav2">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="nav2">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#destinations">Destinations</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tours">Circuits</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="home" class="hero-travel mb-4">
+    <div class="hero-content container">
+      <h1 class="display-5 fw-bold">Découvrez le monde avec nous</h1>
+      <p class="lead">Des expériences faites sur mesure pour chaque voyageur</p>
+      <a class="btn btn-lg btn-primary mt-3" href="#destinations">Voir nos destinations</a>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- DESTINATIONS GRID -->
+    <section id="destinations" class="mb-5">
+      <h2 class="mb-4">Destinations populaires</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card destination-card shadow-sm">
+            <img src="paris.jpg" class="card-img-top" alt="Paris">
+            <div class="card-body">
+              <h5 class="card-title">Paris, France</h5>
+              <p class="card-text">Romance, musées et gastronomie.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card destination-card shadow-sm">
+            <img src="bali.jpg" class="card-img-top" alt="Bali">
+            <div class="card-body">
+              <h5 class="card-title">Bali, Indonésie</h5>
+              <p class="card-text">Plages, temples et détente.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card destination-card shadow-sm">
+            <img src="iceland.jpg" class="card-img-top" alt="Islande">
+            <div class="card-body">
+              <h5 class="card-title">Islande</h5>
+              <p class="card-text">Paysages lunaires et aurores boréales.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOURS - Accordion -->
+    <section id="tours" class="mb-5">
+      <h2 class="mb-4">Nos circuits</h2>
+
+      <div class="accordion" id="toursAccordion">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingOne">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#tour1">
+              Circuit Découverte - 7 jours
+            </button>
+          </h2>
+          <div id="tour1" class="accordion-collapse collapse" data-bs-parent="#toursAccordion">
+            <div class="accordion-body">
+              Un itinéraire complet pour découvrir les incontournables. <a href="#">Voir les détails</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingTwo">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#tour2">
+              Aventure & Nature - 10 jours
+            </button>
+          </h2>
+          <div id="tour2" class="accordion-collapse collapse" data-bs-parent="#toursAccordion">
+            <div class="accordion-body">
+              Randonnées, parcs nationaux et paysages époustouflants. <a href="#">Voir les détails</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingThree">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#tour3">
+              Évasion Luxe - 5 jours
+            </button>
+          </h2>
+          <div id="tour3" class="accordion-collapse collapse" data-bs-parent="#toursAccordion">
+            <div class="accordion-body">
+              Séjours haut de gamme avec activités exclusives. <a href="#">Voir les détails</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT FORM -->
+    <section id="contact" class="mb-5">
+      <h2>Contactez-nous</h2>
+      <form class="row g-3">
+        <div class="col-md-6">
+          <label class="form-label">Nom</label>
+          <input type="text" class="form-control" placeholder="Votre nom">
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-control" placeholder="email@exemple.com">
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Destination d'intérêt</label>
+          <select class="form-select">
+            <option>Choisir...</option>
+            <option>Paris</option>
+            <option>Bali</option>
+            <option>Islande</option>
+          </select>
+        </div>
+        <div class="col-12">
+          <label class="form-label">Message</label>
+          <textarea class="form-control" rows="4"></textarea>
+        </div>
+        <div class="col-12">
+          <button class="btn btn-primary">Envoyer</button>
+        </div>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="text-center py-4">
+    <div class="container">
+      <p class="mb-2">&copy; Voyages Horizon — Tous droits réservés</p>
+      <div>
+        <a href="#" class="me-3">FB</a>
+        <a href="#" class="me-3">IG</a>
+        <a href="#">TW</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
